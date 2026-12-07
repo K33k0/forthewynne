@@ -3,6 +3,7 @@
   "shortForm": "FTW",
   "version": "2.0",
   "font": { "family": "Inter", "fallback": ["Arial", "sans-serif"] },
+  "monoFont": { "family": "JetBrains Mono", "fallback": ["Consolas", "monospace"], "use": "Logo tagline and code-style accents only" },
   "colors": {
     "indigo": "#4338CA",
     "indigoLight": "#8B83F5",
@@ -19,5 +20,8 @@
     "mutedLight": "#A3A1B8"
   },
   "gradient": ["#4338CA", "#7C3AED", "#FF2D87"],
-  "logo": { "F": "indigo", "T": "indigo", "W": "pink" }
+  "logo": {
+    "light": { "F": "indigo", "T": "indigo", "W": "pink", "tagline": "ink" },
+    "dark": { "F": "indigoLight", "T": "indigoLight", "W": "pink", "tagline": "inkLight" }
+  }
 }

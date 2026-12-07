@@ -27,7 +27,7 @@
 
   /* Type */
   --ftw-font: "Inter", Arial, sans-serif;
-  --ftw-weight-logo: 800;
+  --ftw-font-mono: "JetBrains Mono", Consolas, monospace; /* tagline and code-style accents only */
   --ftw-weight-heading: 700;
   --ftw-weight-ui: 500;
   --ftw-weight-body: 400;

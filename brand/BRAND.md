@@ -1,6 +1,6 @@
 # For The Wynne — Brand Guidelines
 
-> **Version 2.0 · November 2026** · Replaces the Eceltra brand (v1.2).
+> **Version 2.0 · November 2026** · Replaces the Ecletra brand (v1.2).
 > This file is self-contained. Copy this `brand/` folder (from the website repo, `K33k0/forthewynne`) into any project (or paste this file into an AI assistant) to give it full brand context.
 
 ---
@@ -17,7 +17,7 @@
 | Primary colour | Indigo `#4338CA` |
 | Accent colour | Pink `#FF2D87` (reserved for the W) |
 | Colour balance | About 70% indigo family, 30% pink |
-| Primary logo | "FTW" with the W in pink, "For The Wynne" centred beneath |
+| Primary logo | "FTW" with the W in pink, the tagline `> For The Wynne_` (JetBrains Mono) centred beneath |
 | Icon / favicon | "FTW" monogram only |
 | Tokens | `tokens.css`, `palette.json` (same folder) |
 
@@ -31,7 +31,7 @@
 
 **The promise.** Honest, well-made work, shown plainly. Confident without being self-important.
 
-**History.** The brand was previously Eceltra, an unused name with no customers or audience. Nothing needs to carry over except the colours and typeface.
+**History.** The brand was previously Ecletra, an unused name with no customers or audience. Nothing needs to carry over except the colours and typeface.
 
 ---
 
@@ -69,7 +69,7 @@ There are two marks, and both use the same letterforms.
 ### Approved variants
 | Variant | F, T | W | Background |
 | --- | --- | --- | --- |
-| Dark (default) | Indigo-light `#8B83F5` or white | Pink `#FF2D87` | Charcoal `#0F1123` |
+| Dark (default) | Indigo Light `#8B83F5` | Pink `#FF2D87` | Charcoal `#0F1123` |
 | Light | Indigo `#4338CA` | Pink `#FF2D87` | Cloud `#F4F5FF` |
 | Single-colour white | White | White | Any dark |
 | Single-colour dark | Ink `#171629` | Ink `#171629` | Any light |
@@ -99,9 +99,13 @@ All letters are converted to vector outlines, so no font needs to be installed. 
 | `logo-dark.svg` | Primary lockup, for dark backgrounds |
 | `logo-white.svg` | Single-colour white |
 | `logo-ink.svg` | Single-colour dark |
-| `ftw.svg` | Monogram, transparent background |
+| `ftw.svg` | Monogram, transparent background, for light backgrounds |
+| `ftw-dark.svg` | Monogram, transparent background, for dark backgrounds |
+| `ftw-tight.svg` / `ftw-tight-dark.svg` | Monogram cropped tight (no square padding), for headers on light / dark |
 | `ftw-icon.svg` | App icon / favicon on Charcoal (default) |
 | `ftw-icon-light.svg` | App icon on Cloud |
+| `ftw-icon-square.svg` | Full-bleed icon on Charcoal, for Apple touch icons |
+| `ftw-icon-maskable.svg` | Android / PWA maskable icon (monogram inside the safe zone) |
 
 ### Protection rules
 - **Clear space:** at least the height of the T on every side.
@@ -137,7 +141,7 @@ All letters are converted to vector outlines, so no font needs to be installed. 
 
 ## 5. Typography
 
-**Inter** is the only typeface. The website self-hosts `inter-latin.woff2`.
+**Inter** is the main typeface; **JetBrains Mono** is used only for the logo tagline and code-style accents. The website self-hosts `inter-latin.woff2` and `jetbrains-mono-latin.woff2`.
 
 | Use | Weight | Notes |
 | --- | --- | --- |
@@ -191,7 +195,7 @@ On the website, put the work first, follow it with an honest one-person About pa
 | Colour tokens (JSON) | `palette.json` | Done |
 | Primary lockup masters | `logo/logo*.svg` | Done |
 | Monogram and icon masters | `logo/ftw*.svg` | Done |
-| Favicon / app icon PNGs | Exported from `logo/ftw-icon.svg` | To export |
-| Social card | `social-card.png` | To export |
+| Favicon / app icon PNGs | Exported from `logo/ftw-icon*.svg` to the website's `dist/assets/` | Done |
+| Social card | `social-card.png` in the website's `dist/assets/` | Done |
 
 Trademark clearance has not been checked.
