@@ -1,6 +1,6 @@
 # For The Wynne — Brand Guidelines
 
-> **Version 2.0 · November 2026** · Replaces the Ecletra brand (v1.2).
+> **Version 2.1 · December 2026** · Replaces the Ecletra brand (v1.2).
 > This file is self-contained. Copy this `brand/` folder (from the website repo, `K33k0/forthewynne`) into any project (or paste this file into an AI assistant) to give it full brand context.
 
 ---
@@ -18,7 +18,8 @@
 | Accent colour | Pink `#FF2D87` (reserved for the W) |
 | Colour balance | About 70% indigo family, 30% pink |
 | Primary logo | "FTW" with the W in pink, the tagline `> For The Wynne_` (JetBrains Mono) centred beneath |
-| Icon / favicon | "FTW" monogram only |
+| Icon / favicon | "FTW" monogram only (For The Wynne itself; apps have their own) |
+| Apps | Own name, logo and look, plus the FTW logo and "by For The Wynne" (section 8) |
 | Tokens | `tokens.css`, `palette.json` (same folder) |
 
 ---
@@ -64,7 +65,7 @@ There are two marks, and both use the same letterforms.
 
 ### Monogram
 - "FTW" only, with the same pink W.
-- Use it for the favicon, app and home-screen icons, and social avatars.
+- Use it for For The Wynne's own favicon, home-screen icons and social avatars, and as the small credit mark inside apps (section 8). Never use it as an app's icon.
 
 ### Approved variants
 | Variant | F, T | W | Background |
@@ -118,6 +119,8 @@ All letters are converted to vector outlines, so no font needs to be installed. 
 
 ## 4. Colour system
 
+This section and section 5 govern For The Wynne's own site and materials. Apps may choose their own colours and typefaces (section 8).
+
 **70% indigo, 30% pink.** This is a guide to visual weight, not a pixel formula. Indigo carries the mass; pink marks the point of emphasis (the W, a key link, one highlight per screen).
 
 | Name | Hex | Role |
@@ -170,7 +173,9 @@ All letters are converted to vector outlines, so no font needs to be installed. 
 
 ---
 
-## 7. Applications
+## 7. Touchpoints
+
+These are for For The Wynne itself. For apps, see section 8.
 
 | Touchpoint | Mark | Spec |
 | --- | --- | --- |
@@ -186,7 +191,29 @@ On the website, put the work first, follow it with an honest one-person About pa
 
 ---
 
-## 8. File handoff
+## 8. Apps and products
+
+For The Wynne is the maker; each app is its own product. Apps should feel related by their honesty and care, not by looking the same.
+
+### Each app has its own
+- **Name.** Unique, and not "FTW" or "For The Wynne" with a descriptor added.
+- **Logo and icon.** Drawn for that app, and used for its favicon, app and home-screen icons, store listing and header. Don't reuse or adapt the FTW lettering, shared bar, pink W or terminal-prompt tagline.
+- **Look.** Colours, typefaces, layout and tone can suit the app. The FTW palette and Inter are available but not required.
+
+### Every app must
+- **Show the FTW logo** at least once, somewhere easy to find: an About screen, settings or the footer.
+- **Say "by For The Wynne"** beside or near that logo, and in its README and store or product listing.
+- **Link to `forthewynne.uk`** from the credit, where links are possible.
+
+### Using the FTW logo in an app
+- Use the approved files unchanged: `logo/ftw-tight.svg` or `logo/ftw-tight-dark.svg` for a small credit, or `logo/logo.svg` / `logo/logo-dark.svg` where there is at least 120 px of width.
+- If it clashes with the app's colours, use `logo/logo-white.svg` or `logo/logo-ink.svg`, or a single-colour monogram.
+- Keep it smaller and quieter than the app's own logo. The protection rules in section 3 still apply.
+- Copy the files into the app; don't redraw them.
+
+---
+
+## 9. File handoff
 
 | Need | File | Status |
 | --- | --- | --- |
